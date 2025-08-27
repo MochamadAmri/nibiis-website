@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIBIIS Primary School</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="header-container">
+        <div class="logo-area">
+          <img
+            src="Logo NIBIIS/logo NIBIIS 2.png"
+            alt="Logo NIBIIS"
+            class="logo"
+          />
+          <span class="school-name">NIBIIS Primary School</span>
+        </div>
+        <nav class="nav-area">
+          <ul class="nav-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li class="dropdown">
+              <a href="#" onclick="event.preventDefault();">
+                Tentang Kami <i class="fas fa-caret-down"></i>
+              </a>
+
+              <ul class="dropdown-menu">
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#visi-misi">Visi & Misi</a></li>
+              </ul>
+            </li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li>
+              <a href="#chatBox" onclick="toggleChat()">💬 Chat Sekolah</a>
+            </li>
+          </ul>
+          <div class="cta-button">
+            <a
+              href="https://forms.gle/i7312WvrXpQKzYRu8"
+              target="_blank"
+              class="enroll-btn"
+            >
+              Pendaftaran <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section id="beranda" class="hero-section">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>NIBIIS Primary School</h1>
+          <p>
+            Mendidik dengan visi, melayani dengan hati, berkarya sepenuh hati
+          </p>
+        </div>
+        <div class="hero-media">
+          <video autoplay muted loop>
+            <source src="Logo NIBIIS/Nibiispage.mp4" type="video/mp4" />
+            Browser tidak mendukung video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="profil" class="section-center">
+      <h2>Nurul Ilmi Bilingual Integrated Islamic School (NIBIIS)</h2>
+      <p>
+        Nurul Ilmi adalah sekolah Islam terpadu dwibahasa yang berada di bawah
+        naungan Yayasan Umat Sejahtera Intelektual (YUSI), yang secara aktif
+        berpartisipasi dalam mencerdaskan kehidupan bangsa Indonesia dengan
+        membangun generasi yang taat.<br />Perjalanan dimulai ketika YUSI
+        mendirikan NIBIIS PRE-PRIMARY pada tahun 2002 di Pondok Timur Indah,
+        Kab. Bekasi, tepatnya di Jl. Garuda Raya Blok G 310.<br />Setahun
+        kemudian, yaitu pada tahun 2003, YUSI mendirikan NIBIIS PRIMARY di
+        Pondok Timur Indah, Kab. Bekasi, berlokasi di Jl. Panda Raya Blok D
+        32–36.<br />Pada tahun 2004, sekolah ini kemudian pindah ke lokasi baru
+        di Pondok Timur Indah Khusus, Jl. Nurul Ilmi Raya No. 1.
+      </p>
+    </section>
+
+    <section id="visi-misi" class="section-center">
+      <h2>Visi & Misi</h2>
+      <h3>Visi</h3>
+      <p>
+        Menjadi lembaga pendidikan Islam terbaik serta menjadi rujukan dan
+        harapan bagi umat yang berpedoman pada Al-Qur’an dan As-Sunnah
+      </p>
+      <h3>Misi</h3>
+      <ul style="display: inline-block; text-align: left">
+        <li>
+          Menumbuhkan anak-anak menjadi pembelajar sepanjang hayat yang
+          bertanggung jawab kepada Allah, diri sendiri, dan komunitasnya.
+        </li>
+        <li>
+          Membina anak-anak untuk mengembangkan kecerdasan holistik yang
+          mencakup aspek spiritual, emosional, dan intelektual.
+        </li>
+        <li>
+          Mengubah sekolah menjadi rumah kedua yang penuh kasih sayang bagi
+          siswa.
+        </li>
+        <li>
+          Membentuk generasi muda yang berkarakter Rahmatan Lil ‘Alamin melalui
+          kolaborasi erat dengan orang tua dan lingkungan sekitar.
+        </li>
+      </ul>
+    </section>
+
+    <section id="galeri">
+      <h2 style="text-align: center">Galeri Kegiatan</h2>
+
+      <div class="galeri-container">
+        <div
+          class="gallery-item"
+          onclick="openModal('Kegiatan NLC/IMG_5684.JPG', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_5684.JPG" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+        <div
+          class="gallery-item"
+          onclick="openModal('Kegiatan NLC/IMG_5683.JPG', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_5683.JPG" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+        <div
+          class="gallery-item"
+          onclick="openModal('Kegiatan NLC/IMG_5699.JPG', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_5699.JPG" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+        <div
+          class="gallery-item"
+          onclick="openModal('Kegiatan NLC/IMG_9440.JPG', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_9440.JPG" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+
+        <!-- Gambar tambahan yang disembunyikan dulu -->
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Kegiatan NLC/IMG_20250508_164743.jpg', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_20250508_164743.jpg" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Kegiatan NLC/IMG_9443.JPG', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_9443.JPG" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Kegiatan NLC/IMG_9444.JPG', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_9444.JPG" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Kegiatan NLC/IMG_5653.JPG', 'Supercamp NIBIIS 24/25')"
+        >
+          <img src="Kegiatan NLC/IMG_5653.JPG" alt="Kegiatan" />
+          <p class="desc">Supercamp NIBIIS Primary</p>
+        </div>
+
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Charity/IMG-20241129-WA0006.jpg', 'Charity Grade 6')"
+        >
+          <img src="Charity/IMG-20241129-WA0006.jpg" alt="Kegiatan" />
+          <p class="desc">Charity Grade 6</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Charity/IMG-20241129-WA0018.jpg', 'Charity Grade 6')"
+        >
+          <img src="Charity/IMG-20241129-WA0018.jpg" alt="Kegiatan" />
+          <p class="desc">Charity Grade 6</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Charity/IMG-20241129-WA0019.jpg', 'Charity Grade 6')"
+        >
+          <img src="Charity/IMG-20241129-WA0019.jpg" alt="Kegiatan" />
+          <p class="desc">Charity Grade 6</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Charity/IMG-20241129-WA0022.jpg', 'Charity Grade 6')"
+        >
+          <img src="Charity/IMG-20241129-WA0022.jpg" alt="Kegiatan" />
+          <p class="desc">Charity Grade 6</p>
+        </div>
+
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('NIBIIS Open House/IMG_5591.JPG', 'Open House')"
+        >
+          <img src="NIBIIS Open House/IMG_5591.JPG" alt="Kegiatan" />
+          <p class="desc">Open House 2024-2025</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('NIBIIS Open House/IMG_5594.JPG', 'Open House')"
+        >
+          <img src="NIBIIS Open House/IMG_5594.JPG" alt="Kegiatan" />
+          <p class="desc">Open House 2024-2025</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('NIBIIS Open House/IMG_5615.JPG', 'Open House')"
+        >
+          <img src="NIBIIS Open House/IMG_5615.JPG" alt="Kegiatan" />
+          <p class="desc">Open House 2024-2025</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('NIBIIS Open House/IMG_5616.JPG', 'Open House')"
+        >
+          <img src="NIBIIS Open House/IMG_5616.JPG" alt="Kegiatan" />
+          <p class="desc">Open House 2024-2025</p>
+        </div>
+
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Fieldtrip/1.jpg', 'Field Trip Upper Grade')"
+        >
+          <img src="Fieldtrip/1.jpg" alt="Kegiatan" />
+          <p class="desc">Field Trip NIBIIS</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Fieldtrip/2.jpg', 'Field Trip Upper Grade')"
+        >
+          <img src="Fieldtrip/2.jpg" alt="Kegiatan" />
+          <p class="desc">Field Trip NIBIIS</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Fieldtrip/3.jpg', 'Field Trip Upper Grade')"
+        >
+          <img src="Fieldtrip/3.jpg" alt="Kegiatan" />
+          <p class="desc">Field Trip NIBIIS</p>
+        </div>
+        <div
+          class="gallery-item hidden"
+          onclick="openModal('Fieldtrip/4.jpg', 'Field Trip Upper Grade')"
+        >
+          <img src="Fieldtrip/4.jpg" alt="Kegiatan" />
+          <p class="desc">Field Trip NIBIIS</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 20px">
+        <button id="loadMore">Load More</button>
+      </div>
+    </section>
+    <div
+      id="chatBox"
+      style="
+        display: none;
+        position: fixed;
+        bottom: 80px;
+        right: 20px;
+        background: #fff;
+        padding: 20px;
+        width: 300px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        z-index: 999;
+      "
+    >
+      <h4>Chat dengan Sekolah</h4>
+      <form action="https://formspree.io/f/mpwldedy" method="POST">
+        <input
+          type="text"
+          name="nama"
+          placeholder="Nama Anda"
+          required
+        /><br /><br />
+        <textarea
+          name="pesan"
+          placeholder="Pertanyaan Anda..."
+          required
+        ></textarea
+        ><br /><br />
+        <button type="submit">Kirim</button>
+      </form>
+    </div>
+
+    <section id="kontak">
+      <h2>Kontak Kami</h2>
+      <form id="kontakForm">
+        <input type="text" placeholder="Nama" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Pesan" required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+      <p id="pesanSukses" style="display: none">Pesan berhasil dikirim!</p>
+    </section>
+
+    <footer>
+      <div class="footer-info">
+        <div class="alamat">
+          <i class="fas fa-location-dot"></i> Jl. Nurul Ilmi No1 Cipete Raya PTI
+          Khusus, Kel. Jatimulya, Kec. Tambun Selatan
+        </div>
+        <div class="kontak">
+          <div>
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:primary@nurulilmi.sch.id"
+              >primary@nurulilmi.sch.id</a
+            >
+          </div>
+          <div>
+            <i class="fas fa-phone"></i>
+            <a href="tel:+628984110101">+62 898-4110-101</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Modal Popup Gambar -->
+    <div id="imgModal" class="modal">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img class="modal-content" id="modalImage" />
+      <div id="modalCaption" class="modal-caption"></div>
+    </div>
+  </body>
+</html>
